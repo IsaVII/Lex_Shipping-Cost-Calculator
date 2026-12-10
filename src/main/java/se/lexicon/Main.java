@@ -20,17 +20,7 @@ public class Main {
         ApplicationContext context =
                 new AnnotationConfigApplicationContext(ShippingAppConfig.class);
 
-
-            // Manual object creation (composition root)
-        List<ShippingCostCalculator> calculators = List.of(
-                new StandardDomesticShipping(),
-                new ExpressInternationalShipping()
-        );
-
-
-        ShippingCalculatorFactory factory = new ShippingCalculatorFactory(calculators);
-        
-        ShippingService shippingService = new ShippingService(factory);
+        ShippingService shippingService = context.getBean(ShippingService.class);
 
         ShippingRequest domesticStandardRequest = new ShippingRequest(Destination.DOMESTIC, Speed.STANDARD, 10.0);
         System.out.println("Shipping cost: " + shippingService.quote(domesticStandardRequest));
