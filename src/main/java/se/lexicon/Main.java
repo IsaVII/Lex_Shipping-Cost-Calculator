@@ -17,21 +17,21 @@ public class Main {
         ShippingService shippingService = context.getBean(ShippingService.class);
 
         ShippingRequest domesticStandardRequest = new ShippingRequest(Destination.DOMESTIC, Speed.STANDARD, 10.0);
-        System.out.println("Shipping cost: " + shippingService.quote(domesticStandardRequest));
+        System.out.println("Shipping cost Domestic and Standard: " + shippingService.quote(domesticStandardRequest));
 
         ShippingRequest internationalExpressRequest = new ShippingRequest(Destination.INTERNATIONAL, Speed.EXPRESS, 15.0);
-        System.out.println("Shipping cost: " + shippingService.quote(internationalExpressRequest));
+        System.out.println("Shipping cost International and Express: " + shippingService.quote(internationalExpressRequest));
 
         ShippingRequest lightDomesticRequest = new ShippingRequest(Destination.DOMESTIC, Speed.STANDARD, 5.0);
-        System.out.println("Shipping cost: " + shippingService.quote(lightDomesticRequest));
+        System.out.println("Shipping cost Domestic and Standard: " + shippingService.quote(lightDomesticRequest));
 
         ShippingRequest heavyInternationalExpressRequest = new ShippingRequest(Destination.INTERNATIONAL, Speed.EXPRESS, 20.0);
-        System.out.println("Shipping cost: " + shippingService.quote(heavyInternationalExpressRequest));
+        System.out.println("Shipping cost International and Express: " + shippingService.quote(heavyInternationalExpressRequest));  
 
         ShippingRequest domesticExpressRequest = new ShippingRequest(Destination.DOMESTIC, Speed.EXPRESS, 20.0);
-        System.out.println("Shipping cost: " + shippingService.quote(domesticExpressRequest));
+        System.out.println("Shipping cost Domestic and Express: " + shippingService.quote(domesticExpressRequest));
    
         ShippingRequest internationalStandardRequest = new ShippingRequest(Destination.INTERNATIONAL, Speed.STANDARD, 25.0);
-        System.out.println("Shipping cost: " + shippingService.quote(internationalStandardRequest));
+        System.out.println("Shipping cost International and Standard: " + shippingService.quote(internationalStandardRequest));
     }
 }
