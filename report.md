@@ -14,6 +14,7 @@ Participated actively in the discussion.
 
 ## Isa Hellström
 Mainly guided the group through the workshop and shared the screen in the end while explaining how the annotation system works.
+Responsible for the report.
 
 ## Jimmy Holmström
 Participated actively in the discussion. 
