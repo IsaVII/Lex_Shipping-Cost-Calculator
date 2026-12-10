@@ -1,5 +1,6 @@
 package se.lexicon.service;
 
+import jakarta.annotation.PostConstruct;
 import org.springframework.stereotype.Component;
 import se.lexicon.model.ShippingRequest;
 
@@ -9,6 +10,11 @@ import java.util.List;
 public class ShippingCalculatorFactory {
 
     private final List<ShippingCostCalculator> calculators;
+
+    @PostConstruct
+    public void init() {
+        IO.println("ShippingCalculatorFactory initialized");
+    }
 
     public ShippingCalculatorFactory(List<ShippingCostCalculator> calculators) {
         this.calculators = calculators;

@@ -1,5 +1,6 @@
 package se.lexicon.service;
 
+import jakarta.annotation.PostConstruct;
 import org.springframework.stereotype.Service;
 import se.lexicon.model.ShippingRequest;
 
@@ -7,7 +8,12 @@ import se.lexicon.model.ShippingRequest;
 public class ShippingService {
     private final ShippingCalculatorFactory factory;
 
-    public ShippingService(ShippingCalculatorFactory factory) {
+    @PostConstruct
+    public void init() {
+        IO.println("ShippingService initialized");
+    }
+    
+    public ShippingService(ShippingCalculatorFactory factory) { 
         this.factory = factory;
     }
 
